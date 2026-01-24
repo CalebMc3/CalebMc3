@@ -1,4 +1,12 @@
-## Hi, I'm Caleb McElheny 👋
+# Hi, I'm Caleb :)
+I'm currently working towards a degree in computer science
+
+## Projects I'm Looking Forward To:
+**1. Relearning Python:**\
+I learned some basic python for an AP class in highschool, but I haven't used it in a while. I plan to get back into it this year.
+
+**2. Learning About Multithreading:**\
+One of my classes this year has a unit and project on multithreading. I've wondered how running parallel code works for a while now, and I'm excited to have the chance to learn about it.
 
 <!--
 **CalebMc3/CalebMc3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
